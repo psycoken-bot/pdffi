@@ -1,0 +1,8 @@
+PySide6>=6.7,<7
+pypdfium2>=4.30,<5
+pikepdf>=9,<10
+pdfminer.six>=20231228
+fonttools>=4.50
+pytesseract>=0.3
+opencv-python>=4.9
+Pillow>=10

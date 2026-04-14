@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+main.dist/
+main.build/
+main.onefile-build/
+Output/
+.pytest_cache/
+*.bak
+*.log
+.DS_Store
+cert.pfx
