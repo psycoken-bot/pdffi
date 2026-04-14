@@ -168,9 +168,8 @@ def test_insert_pages_from_file():
     pdf = _make_test_pdf(2)
     # Create a source PDF to insert from
     src = _make_test_pdf(3)
-    with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
-        src.save(f.name)
-        src_path = f.name
+    src_path = tempfile.mktemp(suffix=".pdf")
+    src.save(src_path)
 
     cmd = InsertPagesFromFileCommand(pdf, src_path, 1)
     cmd.execute()
